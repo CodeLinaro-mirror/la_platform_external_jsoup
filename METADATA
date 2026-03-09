@@ -16,7 +16,8 @@ third_party {
   identifier {
     type: "Git"
     value: "https://github.com/jhy/jsoup"
-    version: "jsoup-1.17.2"
+    version: "9dec1baba5b3d0fa11268c95630b391f9de664ad"
+    closest_version: "jsoup-1.17.2"
     primary_source: true
   }
 }
