@@ -12,6 +12,7 @@ license {
 java_library_static {
     name: "jsoup",
     host_supported: true,
+    sdk_version: "current",
     srcs: ["src/main/java/**/*.java"],
     static_libs: ["jspecify"],
 }
